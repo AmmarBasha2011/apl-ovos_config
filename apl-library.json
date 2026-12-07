@@ -2,7 +2,7 @@
   "name": "ovos_config",
   "package": "ovos-config",
   "version": "1.0.0",
-  "title": "مكتبة ovos_config — مكتبة ovos_config للغة APL للغة APL",
+  "title": "مكتبة ovos_config للغة APL",
   "description": "مكتبة ovos_config للغة APL. كلمات عربية للغة APL تلف حزمة ovos_config.",
   "entry": "ovos_config_funcs.py",
   "license": "PSF-2.0",
